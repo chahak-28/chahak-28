@@ -46,7 +46,7 @@ ordering, product listings, and inventory management to support local producers.
 
 ---
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chahak-28&theme=cobalt" height="180em" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chahak-28&theme=violet-dark" height="180em" />
 </p>
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=chahak-28&theme=react-dark&hide_border=true" />
